@@ -1,0 +1,70 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments & IDEs
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Datasets (not redistributable)
+data_eeg*/
+data_raw*/
+DEAP/
+SEED/
+*.hdf
+*.hdf5
+*.dat
+*.mat
+*.npy
+*.npz
+*.pkl
+num_chan_local_graph*
+
+# Experiment outputs, weights, checkpoints & logs
+outputs/
+results/
+save/
+experiments/results/
+weights/
+checkpoints/
+checkpoint/
+ckpt/
+resume/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.jsonl
+*.lock
+*.tmp
+*.bak
+
+# Manuscripts, documents & local scripts
+*.docx
+*.doc
+*.dotx
+*.pdf
+*.pptx
+*.xlsx
+*.html
+*.bat
+docs/
+AGENTS.md
+tmp/
+
+# Secrets & local configs
+.env
+.env.*
+*.local.json
+*secret*
+*credential*

@@ -1,0 +1,32 @@
+TAEA-GCN: Graph Convolutional Network with Temporal Alignment and Electrode-Wise Attention
+Copyright (c) 2026 dxw2544523082 (https://github.com/dxw2544523082/TAEA-GCN)
+
+1. Original Contributions
+The following original modules, architectures, protocols, and scripts in this repository
+are created and owned by the author (dxw2544523082) as part of ongoing academic research
+and graduate thesis work on EEG emotion recognition:
+  - experiments/performance/electrode_time/model.py
+      (AlignedScaleFusion, ElectrodeWindows, ElectrodeTimeATDGNN, topology, window_plan)
+  - experiments/performance/candidates.py
+      (signed_norm absolute-degree symmetric normalization, M0-M8 diagnostic candidates)
+  - experiments/performance/electrode/model.py, experiments/performance/window/model.py
+  - experiments/performance/m11_dev/ (arms.py, model.py)
+  - experiments/performance/p5/model.py
+  - experiments/deap_adapter.py, experiments/pilot_preprocessing.py,
+    experiments/split_manifest.py, experiments/v26/prepare.py
+  - run_taea_gcn.py, tests/test_taea_gcn.py
+
+2. Academic Integrity & Anti-Plagiarism Statement
+- This repository is published solely for academic reproducibility and peer inspection.
+- Unauthorized plagiarism, misappropriation, claiming authorship of this architecture or
+  code in papers, theses, competitions, or commercial products without explicit permission
+  and proper attribution to this repository is strictly prohibited.
+- Any derivative academic work or benchmark comparison using this codebase MUST clearly
+  cite this repository (https://github.com/dxw2544523082/TAEA-GCN) and retain this NOTICE
+  file and the LICENSE file.
+
+3. Upstream Attribution
+This project builds upon and modifies the open-source AT-DGNN codebase
+(https://github.com/xmh1011/AT-DGNN, Apache License 2.0) and baseline EEG architectures
+referenced therein (LGGNet, TSception, EEGNet, ShallowConvNet, DeepConvNet, EEG-TCNet,
+TCNet-Fusion, ATCNet, DGCNN). All upstream files remain governed by Apache License 2.0.
